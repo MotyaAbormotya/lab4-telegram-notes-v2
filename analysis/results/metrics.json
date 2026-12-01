@@ -1,0 +1,21 @@
+{
+  "rows_raw": 150,
+  "rows_clean": 150,
+  "rows_removed": 0,
+  "repeated_measurement_rows": 1,
+  "pearson_r": 0.9628654314027963,
+  "permutation_p": 0.0001,
+  "resamples": 9999,
+  "seed": 2026,
+  "alpha": 0.05,
+  "group_sizes": {
+    "Iris-setosa": 50,
+    "Iris-versicolor": 50,
+    "Iris-virginica": 50
+  },
+  "by_species_r": {
+    "Iris-setosa": 0.33163004080411845,
+    "Iris-versicolor": 0.7866680885228169,
+    "Iris-virginica": 0.3221082159003183
+  }
+}
